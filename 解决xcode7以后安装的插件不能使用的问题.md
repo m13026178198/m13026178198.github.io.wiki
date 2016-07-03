@@ -1,4 +1,3 @@
-<h1>解决xcode7以后的版本不能安装插件的问题</h1>
 <p>随着 Xcode7.2的发布，配合 swift2.1，诸多开发者都已经将 xcode 升级到 xcode7.2，作为提高开发效率，我们都会安装各种各样的xcode 的第三方插件，但是诸多童鞋都会遇到，xcode7.2安装插件后，不能正常使用。本文针对该情况，专注解决这个问题。
 究其本质，是因为从Xcode 5开始，苹果要求加入UUID证书从而保证插件的稳定性。因此Xcode版本更新之后，很多插件由于更新不及时，因此需要我们手动的在各插件的Info.plist文件中添加Xcode的UUID。
 具体步骤如下，我们就以安装[VVDocumenter-Xcode](https://github.com/onevcat/VVDocumenter-Xcode)这个插件为例吧。
