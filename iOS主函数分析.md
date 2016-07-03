@@ -2,7 +2,6 @@
 所有的C语言编写的程序,其执行入口都是main()函数,objective-c是基于C语言的面向对象的扩展和修改,同样,所有的oc程序的执行入口同样是main()函数.下面我们来简单分析一下iOS应用程序的main()函数.
 - - -
 我们新建一个测试程序,该测试程序仅仅在屏幕上显示一个Button按钮.我们打开新建好的应用程序代码窗口,如下图所示:
-![xcode项目中看到的主函数](images/iOSmain.png)
 
 ```
 int main(int argc, char * argv[]) {
