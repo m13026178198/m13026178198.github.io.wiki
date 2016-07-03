@@ -3,8 +3,6 @@
 - - -
 我们新建一个测试程序,该测试程序仅仅在屏幕上显示一个Button按钮.我们打开新建好的应用程序代码窗口,如下图所示:
 
-![图片](https://www.douban.com/photos/photo/2364131738/#image)
-
 ```
 int main(int argc, char * argv[]) {
     @autoreleasepool {
